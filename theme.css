@@ -1,0 +1,147 @@
+/* 블루 신뢰형 테마 (2026-12-26, 레퍼런스: 위더스랩 GDWEB TOP 03 모햇)
+   - 내용·id·쇼츠 표시(<!--shorts-->)는 건드리지 않고 겉모습만 바꾼다.
+   - 이 파일과 theme.js를 index.html에서 빼면 예전 모습으로 돌아간다. */
+:root{--blue:#1f5fd6;--navy:#0f2d6b;--ink:#191f28;--sub:#6b7684;--line:#e6ebf3;--tile:#f4f6fa;--sky:#eaf2ff;--yellow:#ffe27a;--red:#c8372d;--wrap:1160px}
+body{background:#ffffff!important;color:var(--ink)!important;font-family:'Pretendard','Noto Sans KR',sans-serif!important;letter-spacing:-.01em}
+body>div{background:#ffffff!important;color:var(--ink)!important}
+a:hover{color:inherit}
+h1,h2,h3{font-family:'Pretendard','Noto Sans KR',sans-serif!important;letter-spacing:-.03em}
+h2{font-size:34px!important;font-weight:800!important;color:var(--ink)!important}
+
+/* 가운데 정렬 폭 */
+header.site-header,section,footer,.nb-notice{padding-left:max(64px,calc((100% - var(--wrap))/2))!important;padding-right:max(64px,calc((100% - var(--wrap))/2))!important}
+
+/* 상단 공지 띠 */
+.nb-notice{display:flex;justify-content:center;align-items:center;gap:14px;min-height:44px;background:#1d2433;color:#d7deea;font-size:14px;padding-top:6px;padding-bottom:6px;text-align:center}
+.nb-notice b{color:#fff;font-weight:700}
+.nb-notice a{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 14px;border-radius:999px;background:#ffffff;color:#1d2433;font-weight:700;font-size:13px;white-space:nowrap}
+
+/* 헤더 */
+.site-header{border-bottom:1px solid var(--line)!important;padding-top:14px!important;padding-bottom:14px!important}
+.site-header>a:first-child span{font-family:'Pretendard','Noto Sans KR',sans-serif!important;font-weight:800!important;font-size:22px!important;color:var(--navy)!important;letter-spacing:-.04em}
+.site-nav{font-size:16px!important;font-weight:600!important;color:#333d4b}
+.site-nav a:hover{color:var(--blue)}
+.site-header>a:last-child{background:var(--blue)!important;border-radius:12px!important;font-size:15px!important}
+
+/* 첫 화면 */
+#top{background:linear-gradient(160deg,#2a6ee6 0%,#1846a3 55%,#123a8c 100%)!important}
+#top>svg rect{fill:transparent!important}
+#top>svg>path:first-of-type{fill:#3f78e0!important}
+.hero-text>p:first-child{font-family:'Pretendard','Noto Sans KR',sans-serif!important;font-size:14px!important;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffffff!important;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 16px;width:fit-content}
+.hero-text h1{font-size:46px!important;font-weight:800!important;line-height:1.3!important;letter-spacing:-.04em}
+.hero-text>p:nth-child(3){font-size:19px!important;color:#dce7fb!important}
+.hero-text a{border-radius:12px!important;min-height:54px!important;font-size:17px}
+.hero-text a:first-child{background:#ffffff!important;color:var(--blue)!important}
+.hero-text a:last-child{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.55)!important}
+
+/* 예배 안내: 4칸 타일 */
+.worship-card{border-radius:24px!important;box-shadow:0 16px 40px rgba(17,38,84,.13)!important;padding:28px!important;display:grid!important;grid-template-columns:repeat(4,1fr);gap:14px!important}
+.worship-card>span{grid-column:1/-1;justify-self:start;background:var(--sky)!important;color:var(--blue)!important;font-size:15px!important;padding:7px 16px!important}
+.worship-card>div{border-left:0!important;background:var(--tile);border-radius:16px;padding:20px 22px!important}
+.worship-card>div>span{color:var(--sub)!important}
+.worship-card strong{color:var(--ink)!important;font-size:32px!important;font-weight:800!important;letter-spacing:-.03em}
+
+/* 바로가기: 둥근 타일 */
+#worship+section{display:grid!important;grid-template-columns:repeat(6,1fr);gap:14px!important;padding-top:40px!important;padding-bottom:16px!important}
+#worship+section>a{width:auto!important;background:var(--tile);border-radius:20px;padding:22px 8px 18px;font-weight:600!important;color:#333d4b;transition:transform .2s,background .2s}
+#worship+section>a:hover{transform:translateY(-4px);background:var(--sky)}
+#worship+section>a>span{background:#ffffff!important;width:60px!important;height:60px!important;border-radius:18px!important;box-shadow:0 6px 14px rgba(31,95,214,.12)}
+
+/* 이번 주 말씀 */
+#sermon{padding-top:88px!important;padding-bottom:88px!important}
+#sermon a[aria-label]{border-radius:24px!important;box-shadow:0 18px 40px rgba(17,38,84,.16)}
+#sermon a[aria-label]>span{background:rgba(255,0,0,.92)!important;width:84px!important;height:84px!important}
+#sermon p[style*="font-size:46px"]{font-family:'Pretendard','Noto Sans KR',sans-serif!important;font-weight:800!important;color:var(--ink)!important;letter-spacing:-.04em}
+#sermon p[style*="font-size:15px"]{display:inline-block;width:fit-content;background:var(--sky);color:var(--blue)!important;padding:6px 14px;border-radius:999px;font-size:14px!important}
+#sermon p[style*="color:#4a5a7a"]{background:var(--tile);border-radius:16px;padding:20px 22px;color:#4e5968!important}
+#sermon a[style*="min-height:48px"]{border-radius:12px!important}
+#sermon a[style*="background:#1846a3"]{background:var(--blue)!important}
+#sermon a[style*="border:1.5px"]{border-color:var(--line)!important;color:#333d4b!important;background:#fff}
+#sermon h2+a,#shorts h2+a,section h2+a{color:var(--blue)!important}
+
+/* 쇼츠 */
+#shorts{background:var(--tile)!important}
+.short-thumb{border-radius:20px!important}
+.short-badge{background:rgba(0,0,0,.6)!important}
+
+/* 처음 오셨나요: 큰 파란 패널 */
+#welcome{background:#ffffff!important;position:relative}
+#welcome::before{content:"";position:absolute;inset:40px max(24px,calc((100% - var(--wrap))/2 - 40px));background:linear-gradient(135deg,#3b82f6,#1f5fd6);border-radius:32px;z-index:0}
+#welcome>div{position:relative;z-index:1}
+#welcome{padding-top:120px!important;padding-bottom:120px!important}
+#welcome>div:first-child h2,#welcome>div:first-child p{color:#ffffff!important}
+#welcome>div:first-child a{background:#ffffff!important;color:var(--blue)!important;border-radius:12px!important}
+#welcome>div:last-child>div{border-radius:20px!important;box-shadow:0 10px 24px rgba(10,40,110,.18)}
+#welcome>div:last-child>div>span:first-child{color:var(--blue)!important;font-size:15px!important;font-weight:800!important;background:var(--sky);border-radius:999px;width:fit-content;padding:4px 12px}
+#welcome>div:last-child>div>span:first-child::before{content:"STEP "}
+
+/* 함께하는 신앙: 흰 카드 + 파란 태그 */
+#life{background:#ffffff!important;color:var(--ink)!important}
+#life h2{color:var(--ink)!important}
+#life>div:first-child p{color:var(--sub)!important}
+#life>div:last-child>div{border:1px solid var(--line)!important;border-radius:20px!important;background:#fff;transition:transform .2s,box-shadow .2s}
+#life>div:last-child>div:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(17,38,84,.1)}
+#life strong{font-family:'Pretendard','Noto Sans KR',sans-serif!important;color:var(--ink)!important;font-size:21px!important;font-weight:800}
+#life strong::before{content:"모임";display:block;width:fit-content;margin-bottom:10px;background:var(--blue);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:6px}
+#life>div:last-child>div>span{color:#4e5968!important}
+
+/* 교회 소식 · 기도 */
+#news{background:var(--tile)!important}
+#news>div:first-child>div{border-top:0!important;gap:10px}
+#news>div:first-child>div>div{background:#fff;border:0!important;border-radius:16px;padding:20px 22px!important}
+#news>div:first-child>div>div>span:first-child{background:var(--sky);color:var(--blue)!important;border-radius:8px;padding:4px 10px;width:auto!important;font-size:14px!important}
+#pray{border:0!important;border-radius:20px!important;box-shadow:0 10px 24px rgba(17,38,84,.08)}
+#pray h3{font-family:'Pretendard','Noto Sans KR',sans-serif!important;font-weight:800;color:var(--ink)!important;font-size:22px!important}
+
+/* 묵상 글 */
+#news+section{border-top:0!important}
+#news+section h2{font-size:30px!important}
+#news+section a{background:var(--tile)!important;border-radius:16px!important;font-weight:600!important}
+#news+section a:hover{background:var(--sky)!important}
+
+/* 오시는 길 */
+#visit{background:#ffffff!important}
+#visit img{border-radius:24px!important;box-shadow:0 18px 40px rgba(17,38,84,.14)}
+#visit a{border-radius:12px!important}
+#visit a[style*="background:#1846a3"]{background:#03c75a!important}
+#visit a[style*="border:1.5px"]{background:#fee500!important;border-color:#fee500!important;color:#191919!important}
+
+/* 바닥 */
+footer{background:#1d2433!important}
+footer strong{font-family:'Pretendard','Noto Sans KR',sans-serif!important}
+
+/* 떠 있는 바로가기 */
+.nb-float{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.nb-float a{display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 20px;border-radius:999px;background:#1d2433;color:#fff;font-weight:700;font-size:15px;box-shadow:0 10px 24px rgba(0,0,0,.22);transition:transform .2s}
+.nb-float a:hover{transform:translateY(-3px);color:#fff}
+.nb-float a.yt{background:#ff0000}
+.nb-float a.tel{background:var(--blue)}
+.nb-float svg{flex:none}
+
+
+/* 카드 줄 맞춤 */
+#welcome>div:last-child{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))}
+#life>div:last-child{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:980px){#life>div:last-child{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){#welcome>div:last-child,#life>div:last-child{grid-template-columns:1fr}}
+
+@media (max-width:980px){
+ .worship-card{grid-template-columns:1fr 1fr}
+ #worship+section{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:760px){
+ header.site-header,section,footer,.nb-notice{padding-left:20px!important;padding-right:20px!important}
+ .nb-notice{font-size:13px;gap:10px}
+ .hero-text h1{font-size:32px!important}
+ h2{font-size:27px!important}
+ .worship-card{padding:20px 16px!important}
+ .worship-card strong{font-size:26px!important}
+ #worship+section{gap:10px!important}
+ #worship+section>a{font-size:14px!important;padding:16px 4px 14px}
+ #welcome::before{inset:24px 12px;border-radius:24px}
+ #welcome{padding:72px 36px!important}
+ .nb-float{right:12px;bottom:12px}
+ .nb-float a{height:46px;padding:0 16px;font-size:14px}
+ .nb-float a span{display:none}
+ .nb-float a{width:46px;padding:0;justify-content:center}
+}
