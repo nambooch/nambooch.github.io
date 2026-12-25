@@ -28,11 +28,13 @@ header.site-header,section,footer,.nb-notice{padding-left:max(64px,calc((100% - 
 #top>svg rect{fill:transparent!important}
 #top>svg>path:first-of-type{fill:#3f78e0!important}
 .hero-text>p:first-child{font-family:'Pretendard','Noto Sans KR',sans-serif!important;font-size:14px!important;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffffff!important;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:7px 16px;width:fit-content}
-.hero-text h1{font-size:46px!important;font-weight:800!important;line-height:1.3!important;letter-spacing:-.04em}
+.hero-text h1{font-size:clamp(32px,3.1vw,44px)!important;white-space:nowrap;font-weight:800!important;line-height:1.3!important;letter-spacing:-.04em}
 .hero-text>p:nth-child(3){font-size:19px!important;color:#dce7fb!important}
 .hero-text a{border-radius:12px!important;min-height:54px!important;font-size:17px}
 .hero-text a:first-child{background:#ffffff!important;color:var(--blue)!important}
 .hero-text a:last-child{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.55)!important}
+
+.hero-text{flex:1.4 1 560px!important}
 
 /* 예배 안내: 4칸 타일 */
 .worship-card{border-radius:24px!important;box-shadow:0 16px 40px rgba(17,38,84,.13)!important;padding:28px!important;display:grid!important;grid-template-columns:repeat(4,1fr);gap:14px!important}
@@ -132,7 +134,7 @@ footer strong{font-family:'Pretendard','Noto Sans KR',sans-serif!important}
 @media (max-width:760px){
  header.site-header,section,footer,.nb-notice{padding-left:20px!important;padding-right:20px!important}
  .nb-notice{font-size:13px;gap:10px}
- .hero-text h1{font-size:32px!important}
+ .hero-text h1{font-size:30px!important;white-space:normal}
  h2{font-size:27px!important}
  .worship-card{padding:20px 16px!important}
  .worship-card strong{font-size:26px!important}
